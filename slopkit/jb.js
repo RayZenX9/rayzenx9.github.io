@@ -394,7 +394,7 @@ let mainMf = null,
   // Padrões: apenas afterglow + GoldHEN.
   if (!params.get("afterglow")) params.set("afterglow", "1");
   if (!params.get("mode")) params.set("mode", "goldhen");
-  if (!params.get("payload")) params.set("payload", "goldhen_2.4b18.14.bin");
+  if (!params.get("payload")) params.set("payload", "goldhen_2.4b19.bin");
   let p = null;
 
   try {
@@ -606,7 +606,7 @@ let mainMf = null,
       ? "slopkit/patches/" + fwKey.replace(".", "") + ".bin"
       : "slopkit/patches/" + (off.kpatch || fwKey.replace(".", "") + ".bin");
     const PAYLOAD_FILE = OWN_KERNEL_STAGE
-      ? (params.get("payload") || "goldhen_2.4b18.14.bin")
+      ? (params.get("payload") || "goldhen_2.4b19.bin")
       : off.payload || "payload.bin";
     const needPatch = OWN_KERNEL_STAGE ? [] : ["k_sysent_661", "k_jmp_rsi"].filter(
       (k) => off[k] === undefined,
