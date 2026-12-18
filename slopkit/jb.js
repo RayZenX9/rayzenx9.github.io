@@ -32,7 +32,7 @@ const params = new URLSearchParams(location.search);
 
 function hostOk() {
   var m = document.getElementById("msgs") || document.getElementById("msg");
-  if (m) m.innerHTML = "GoldHEN v2.4b18.14 carregado ...";
+  if (m) m.innerHTML = "GoldHEN v2.4b19 carregado ...";
 }
 function hostFail() {
   var m = document.getElementById("msgs") || document.getElementById("msg");
@@ -468,7 +468,7 @@ let mainMf = null,
        revalida a chave. Em um firmware para o qual não há estágio, a cadeia
        subiria no WebKit e então escreveria endereços externos no kernel --
        por isso é recusada aqui, antes de qualquer coisa ser tocada. */
-    const SUPPORTED = ["14.02", "14.00", "13.52", "13.50", "13.04", "13.02",
+    const SUPPORTED = ["14.04", "14.02", "14.00", "13.52", "13.50", "13.04", "13.02",
                    "13.00", "12.52", "12.50", "12.02", "12.00"];
     if (params.get("afterglow") && SUPPORTED.indexOf(fwKey) < 0) {
       mark("FW-UNSUPPORTED", fwKey + " -- este build tem um estágio de kernel apenas para "
